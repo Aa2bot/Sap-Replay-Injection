@@ -1,0 +1,12 @@
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ReplayInjector.csproj.AssemblyReference.cache
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ReplayInjector.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ReplayInjector.AssemblyInfoInputs.cache
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ReplayInjector.AssemblyInfo.cs
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ReplayInjector.csproj.CoreCompileInputs.cache
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\bin\Release\net6.0\SAP.ReplayInjector.deps.json
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\bin\Release\net6.0\SAP.ReplayInjector.dll
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\bin\Release\net6.0\SAP.ReplayInjector.pdb
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\SAP.ReplayInjector.dll
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\refint\SAP.ReplayInjector.dll
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\SAP.ReplayInjector.pdb
+C:\Users\Jon\Downloads\New folder\SapReplayInjector\obj\Release\net6.0\ref\SAP.ReplayInjector.dll
